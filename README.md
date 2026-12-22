@@ -35,6 +35,10 @@
   <a href="#-limitations">Limitations</a>
 </p>
 
+<p align="center">
+  <img src="assets/screenshots/01-index.webp" alt="APIx dashboard: the airfare index at 94.26, a map of six routes, and each route's change">
+</p>
+
 ---
 
 ## 🧭 Why it exists
@@ -119,6 +123,20 @@ and each one can be walked back to its stored payload from the dashboard.
 
 *Observed, not asserted: six routes and a few days of live collection. This is
 what our data shows, not a law about airfares.*
+
+---
+
+## 🖥️ The dashboard
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><img src="assets/screenshots/02-when-to-book.webp" alt="APIx booking curve for Delhi to Mumbai: cheapest 7 days before departure at ₹7,730"><br><b>When to book.</b> The cheapest day for each route.</td>
+    <td width="33%" valign="top"><img src="assets/screenshots/03-price-trail.webp" alt="APIx fare grid of 30 prices, with one price traced back to its stored page and SHA-256"><br><b>Price trail.</b> One price, back to its stored page and SHA-256.</td>
+    <td width="33%" valign="top"><img src="assets/screenshots/04-data-quality.webp" alt="APIx data quality page: the seven statuses with row counts, and flagged fares"><br><b>Data quality.</b> Seven statuses, and why a cell is empty.</td>
+  </tr>
+</table>
+
+Fares shown are from 8 September 2026.
 
 ---
 
