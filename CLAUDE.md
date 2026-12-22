@@ -30,9 +30,12 @@ immutability, or anything a statistician reviewing the index would ask us to def
   GitHub already shows pictures of this interface, so publish the branch soon.
 - The seed data here has only 3 days with fares (3, 4 and 8 Sep 2026). The live repo has 41, so the README pictures
   (16 Dec) differ from a local run.
-- The README section "The booking curve" describes 8 Sep. On 16 Dec, 4 of 6 routes were cheapest at 45 days before.
+- The README section "The booking curve" uses all 41 days of fares from the live repo, not only the 3 days here.
 
 ## Change log
+
+- **2026-12-22 (booking curve text):** The README section now covers all 41 days (it was 8 Sep only): T+45 was cheapest
+  on 26 of 41 days, and the curve changed between October and December. Calculated from the seed data of the live repo.
 
 - **2026-12-22 (branch ready):** Brought `main` into the branch. New README pictures from the live site (119.28, 16 Dec).
   Collector fix from `mayankmalik263/apix` (caf9f84): a 403 from the fare API is `BLOCKED`, and the run stops asking
