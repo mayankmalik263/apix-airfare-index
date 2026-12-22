@@ -26,6 +26,7 @@
 </p>
 
 <p align="center">
+  <a href="https://apix-fz3l.onrender.com"><b>Live demo</b></a> ·
   <a href="#-why-it-exists">Why</a> ·
   <a href="#-the-booking-curve">Findings</a> ·
   <a href="#%EF%B8%8F-how-it-works">How it works</a> ·
