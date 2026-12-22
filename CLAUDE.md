@@ -19,15 +19,13 @@ immutability, or anything a statistician reviewing the index would ask us to def
   `webapp/frontend` (no build step), ECharts vendored.
 - **Run it to look at it:** set `APIX_SCHEDULER=off` first, then `python -m webapp.run`. Without that setting, a local
   start runs a catch-up collection at once.
-- **Interface (branch `feat/wayfinding-ui`, 22 Dec 2026):** airport wayfinding look. Black, signal yellow `#FFC80A`,
+- **Interface (on `main` since 22 Dec 2026):** airport wayfinding look. Black, signal yellow `#FFC80A`,
   B612 (Airbus cockpit typeface, OFL, in `vendor/fonts`). Red and green mean only dearer and cheaper, always with a
   sign or an arrow. Light only. `app.css` is shared by the dashboard, `/login` and `/console`.
 - **Rules kept:** 7 statuses, generated history labelled and dashed, every price traced to its stored page.
 
 ## Open items
 
-- `feat/wayfinding-ui` is committed on this computer and holds `main`, but it is not pushed or merged. The README on
-  GitHub already shows pictures of this interface, so publish the branch soon.
 - The seed data here has only 3 days with fares (3, 4 and 8 Sep 2026). The live repo has 41, so the README pictures
   (16 Dec) differ from a local run.
 - The README section "The booking curve" uses all 41 days of fares from the live repo, not only the 3 days here.
